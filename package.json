@@ -1,0 +1,14 @@
+{
+  "name": "coal-mine-website",
+  "version": "1.0.0",
+  "description": "Static website for coal mine project",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -c-1 .",
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
